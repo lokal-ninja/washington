@@ -1,6 +1,6 @@
 ---
 title: Lake Tapps
 url: /lake-tapps/
-latitude: 47.24
-longitude: -122.169
+latitude: 47.251
+longitude: -122.187
 ---

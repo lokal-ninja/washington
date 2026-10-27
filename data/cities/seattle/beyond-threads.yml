@@ -7,5 +7,5 @@ city: Seattle
 street: South Jackson Street
 housenumber: "214"
 phone: ""
-opening_hours: ""
-website: ""
+opening_hours: Mo-Tu,Th 12:00-17:00
+website: https://beyondthreads.com/
