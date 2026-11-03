@@ -1,6 +1,6 @@
 ---
 title: DuPont
 url: /dupont/
-latitude: 47.093
-longitude: -122.645
+latitude: 47.091
+longitude: -122.644
 ---

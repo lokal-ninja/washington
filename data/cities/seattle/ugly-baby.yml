@@ -2,10 +2,10 @@ id: 2397493566
 type: node
 latitude: 47.60822
 longitude: -122.34083
-postcode: 98101;98101-3271
+postcode: "98101"
 city: Seattle
 street: Western Avenue
 housenumber: "1430"
 phone: +1-206-696-0089
-opening_hours: Mo-Th 11:00-17:00; Fr 11:00-18:00; Sa 10:00-18:00; Su 10:00-17:00
+opening_hours: Mo-We 11:00-18:00; Th,Sa,Su 10:00-18:00; Fr 10:00-20:00
 website: https://uglybaby.shop/
