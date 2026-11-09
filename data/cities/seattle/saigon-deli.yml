@@ -7,5 +7,5 @@ city: Seattle
 street: South Jackson Street
 housenumber: "1237"
 phone: +1-206-322-3700
-opening_hours: Th-Tu 07:30-18:00
+opening_hours: Mo,Tu,Th-Su 07:30-18:00
 website: https://saigondeliseattle.cafecityguide.website/

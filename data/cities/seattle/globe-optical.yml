@@ -7,5 +7,5 @@ city: Seattle
 street: 5th Avenue
 housenumber: "2008"
 phone: +1-206-622-7002
-opening_hours: Mo-Fr 09:00-17:00; Sa 09:00-13:00
-website: http://globeoptical.qwestoffice.net/
+opening_hours: Mo,We 09:00-18:00; Tu,Th,Fr 09:00-17:00
+website: http://www.globeoptical.net/
