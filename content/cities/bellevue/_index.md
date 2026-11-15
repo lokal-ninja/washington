@@ -1,6 +1,6 @@
 ---
 title: Bellevue
 url: /bellevue/
-latitude: 47.61
-longitude: -122.201
+latitude: 47.631
+longitude: -122.145
 ---
