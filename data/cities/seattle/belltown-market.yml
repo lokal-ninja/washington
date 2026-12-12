@@ -7,5 +7,5 @@ city: Seattle
 street: 1st Avenue
 housenumber: "2424"
 phone: ""
-opening_hours: Mo-We,Su 07:00-24:00; Th-Sa 07:00-02:00
+opening_hours: Mo-Th,Su 07:00-24:00; Fr,Sa 07:00-02:00
 website: ""

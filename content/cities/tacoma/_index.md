@@ -1,6 +1,6 @@
 ---
 title: Tacoma
 url: /tacoma/
-latitude: 47.223
-longitude: -122.47
+latitude: 47.222
+longitude: -122.468
 ---

@@ -1,6 +1,6 @@
 ---
 title: Vashon
 url: /vashon/
-latitude: 47.449
+latitude: 47.448
 longitude: -122.46
 ---
